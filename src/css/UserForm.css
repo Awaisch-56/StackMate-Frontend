@@ -1,0 +1,92 @@
+.user-form {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.user-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #4a4a4a;
+ font-size: 1.5rem;
+ text-decoration: underline;
+}
+
+.form-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+.address-sec {
+    margin-bottom: 10px;
+}
+.user-form input,
+.user-form select {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.address-group {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  background-color: #fffbe6;
+}
+
+.address-group legend {
+  font-weight: bold;
+  color: #555;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #333;
+  margin: 1rem 0;
+}
+
+.checkbox {
+  margin: 0;
+}
+
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.user-form button {
+  flex: 1;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.user-form button:hover {
+  background-color: #45a049;
+}
+
+.cancel-btn {
+  background-color: #f44336;
+}
+
+.cancel-btn:hover {
+  background-color: #d32f2f;
+}

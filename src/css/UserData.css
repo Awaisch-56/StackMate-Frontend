@@ -1,0 +1,10 @@
+.user-data {
+    background: linear-gradient(135deg, #e5d4c2, #a39e9a);
+    padding: 2rem;
+    min-height: 100vh;
+    /* background-image: url('../public/Image.png'); */
+    /* background-size: cover; */
+    /* background-repeat: no-repeat; */
+    /* background-position: center; */
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+}
